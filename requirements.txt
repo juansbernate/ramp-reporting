@@ -1,0 +1,30 @@
+# Python Dependencies for WAT Framework
+# Ramp Transaction Reporting System
+
+# Core utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Snowflake database integration
+snowflake-connector-python>=3.6.0
+snowflake-sqlalchemy>=1.5.0
+
+# Google APIs for Sheets integration
+google-auth>=2.23.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
+google-api-python-client>=2.100.0
+gspread>=5.12.0
+
+# Data processing
+pandas>=2.1.0
+
+# Email functionality
+secure-smtplib>=0.1.1
+
+# Logging and monitoring
+python-json-logger>=2.0.7
+
+# Utilities
+pytz>=2023.3
+tenacity>=8.2.3  # For retry logic with exponential backoff

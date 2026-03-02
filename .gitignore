@@ -1,0 +1,34 @@
+# Environment and credentials
+.env
+credentials.json
+token.json
+
+# Temporary files
+.tmp/
+
+# Claude Code project files
+.claude/
+
+# Data exports (can be regenerated)
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
